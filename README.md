@@ -8,7 +8,7 @@ A one-line note from a houseplant with a long memory, entered in the make.fun bo
 
 ## The line
 
-> No rush — after 23 days without water, my leaves droop so theatrically your mother-in-law now waters me herself and tells the family group chat she's 'saving your marriage.'
+> No rush, Dan — after 23 days without water, my leaves droop so theatrically your mother-in-law now waters me herself and tells the family group chat she's 'saving your marriage.'
 
 `main.ts` (Node 22, no dependencies) writes this line to `/output/entry.txt`.
 
